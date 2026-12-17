@@ -646,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/Sainvi-j/DSA/tree/master/1148-article-views-i) |
 | [1158-market-analysis-i](https://github.com/Sainvi-j/DSA/tree/master/1158-market-analysis-i) |
 | [1179-reformat-department-table](https://github.com/Sainvi-j/DSA/tree/master/1179-reformat-department-table) |
+| [1211-queries-quality-and-percentage](https://github.com/Sainvi-j/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1393-capital-gainloss](https://github.com/Sainvi-j/DSA/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/Sainvi-j/DSA/tree/master/1407-top-travellers) |
 | [1484-group-sold-products-by-the-date](https://github.com/Sainvi-j/DSA/tree/master/1484-group-sold-products-by-the-date) |
